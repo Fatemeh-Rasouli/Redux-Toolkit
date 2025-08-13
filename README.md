@@ -1,4 +1,4 @@
-#🛒 Redux Toolkit Shopping Cart (React + TypeScript + Vite)
+🛒 Redux Toolkit Shopping Cart (React + TypeScript + Vite)
 This project is a simple shopping cart built with React and Redux Toolkit.
 Users can add products to the cart and view the list of items in a modal.
 
