@@ -1,69 +1,80 @@
-# React + TypeScript + Vite
+#🛒 Redux Toolkit Shopping Cart (React + TypeScript + Vite)
+This project is a simple shopping cart built with React and Redux Toolkit.
+Users can add products to the cart and view the list of items in a modal.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Features
+Display products using React components
 
-Currently, two official plugins are available:
+State management with Redux Toolkit
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Custom hooks for dispatch and selector
 
-## Expanding the ESLint configuration
+Cart modal using React Portal with CSS animations
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Modern and responsive design with CSS Grid
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+RTL (Right-to-Left) text support
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+📦 Installation & Run
+Clone the project:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+bash
+Copy
+Edit
+git clone https://github.com/username/redux-toolkit-shopping-cart.git
+cd redux-toolkit-shopping-cart
+Install dependencies:
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+bash
+Copy
+Edit
+npm install
+Run the development server:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+bash
+Copy
+Edit
+npm run dev
+The app will be available at http://localhost:5173.
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🛠️ Technologies Used
+React 19
+
+Redux Toolkit
+
+TypeScript
+
+Vite
+
+Modern CSS (Grid, Flexbox, Animations)
+
+📁 Project Structure
+css
+Copy
+Edit
+src/
+├─ components/
+│  ├─ Product.tsx
+│  ├─ ProductList.tsx
+│  ├─ Cart.tsx
+│  └─ CartItems.tsx
+├─ Store/
+│  ├─ Store.ts
+│  ├─ Cart-slice.ts
+│  └─ hooks.ts
+├─ data/
+│  └─ items.ts
+├─ App.tsx
+└─ main.tsx
+
+✨ Usage
+Add products to the cart by clicking the "Add to Cart" button
+
+View items and total price in the modal
+
+Close the modal by clicking the close button or outside the modal
+
+📄 License
+This project is licensed under the MIT License.
+
+
