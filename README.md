@@ -21,7 +21,7 @@ Clone the project:
 bash
 Copy
 Edit
-git clone https://github.com/username/redux-toolkit-shopping-cart.git
+git clone https://github.com/Fatemeh-Rasouli/Redux-Toolkit
 cd redux-toolkit-shopping-cart
 Install dependencies:
 
@@ -73,8 +73,4 @@ Add products to the cart by clicking the "Add to Cart" button
 View items and total price in the modal
 
 Close the modal by clicking the close button or outside the modal
-
-📄 License
-This project is licensed under the MIT License.
-
 
